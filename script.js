@@ -397,7 +397,7 @@ document.addEventListener(
             }
 
 
-            if (keyword === "پارک پرنس") {
+            if (keyword === "هدیه") {
 
                 keywordError.textContent =
                     "";
